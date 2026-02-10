@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+}
+
+.app {
+  max-width: 900px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.topic {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px;
+  margin-bottom: 15px;
+  background-color: #fafafa;
+}
+
+.subtopic {
+  margin-left: 20px;
+  padding: 10px;
+  border-left: 3px solid #007bff;
+  margin-top: 10px;
+}
+
+input {
+  padding: 6px;
+  margin-top: 6px;
+  margin-bottom: 6px;
+  width: 250px;
+}
+
+button {
+  padding: 6px 10px;
+  margin-left: 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+}
+
+.delete-btn:hover {
+  background-color: #b02a37;
+}
+
+ul {
+  margin-top: 5px;
+}
+
+li {
+  margin-bottom: 5px;
+}
