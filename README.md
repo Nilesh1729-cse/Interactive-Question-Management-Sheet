@@ -44,12 +44,11 @@ This ensures alignment with the functional requirements while keeping the UI cle
 2. Install dependencies:
    ```bash
    npm install
-Start the development server:
+3. Start the development server:
+   ```bash
+   npm run dev
 
-npm run dev
-
-Open the browser at the URL shown in the terminal (usually http://localhost:5173
-)
+4. Open the browser at the URL shown in the terminal (usually http://localhost:5173)
 
 Reference
 
